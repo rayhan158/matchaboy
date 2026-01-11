@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matchaboy Bangkalan</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #F8FDF4;
+        color: #333;
+    }
+    header {
+        background: url('https://images.pexels.com/photos/3575911/pexels-photo-3575911.jpeg') center/cover no-repeat;
+        height: 60vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-shadow: 2px 2px 8px #000;
+    }
+    header h1 {
+        font-size: 3rem;
+    }
+    .container {
+        padding: 40px 20px;
+    }
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+    .menu-card {
+        background: #fff;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .menu-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #3E8E41;
+        color: #fff;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Matchaboy Bangkalan 🍵</h1>
+</header>
+
+<div class="container">
+    <h2>Tentang Kami</h2>
+    <p>Selamat datang di <strong>Matchaboy Bangkalan</strong> — kedai minuman matcha kekinian dengan cita rasa autentik dan harga bersahabat. Minuman kami dibuat dari bubuk matcha kualitas terbaik yang disukai anak muda Bangkalan. 0</p>
+
+    <h2>Menu Pilihan</h2>
+    <div class="menu">
+
+        <!-- Menu Item 1 -->
+        <div class="menu-card">
+            <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" alt="Matcha OG">
+            <h3>Matcha OG</h3>
+            <p>Matcha klasik yang seimbang dan creamy</p>
+            <p><strong>Rp15.000</strong></p>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="menu-card">
+            <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg" alt="Cloud Matcha">
+            <h3>Cloud Matcha</h3>
+            <p>Matcha dengan topping creamy clouds</p>
+            <p><strong>Rp18.000</strong></p>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="menu-card">
+            <img src="https://images.pexels.com/photos/8878289/pexels-photo-8878289.jpeg" alt="Coconut Matcha">
+            <h3>Coconut Matcha</h3>
+            <p>Matcha dipadukan dengan kelapa segar</p>
+            <p><strong>Rp18.000</strong></p>
+        </div>
+
+        <!-- Menu Item 4 -->
+        <div class="menu-card">
+            <img src="https://images.pexels.com/photos/3764643/pexels-photo-3764643.jpeg" alt="Choco Matcha">
+            <h3>Choco Matcha</h3>
+            <p>Perpaduan matcha dan choco yang legit</p>
+            <p><strong>Rp18.000</strong></p>
+        </div>
+
+    </div>
+
+    <h2>Lokasi Kami</h2>
+    <p><strong>Matchaboy Bangkalan</strong><br>
+       Jl. K.H. Hasyim Asy’ari No.14, Demangan – Bangkalan, Jawa Timur 69115, Indonesia. </p>
+
+    <h2>Pemesanan & Promo</h2>
+    <p>Anda bisa follow Instagram kami untuk info promo, update menu, dan pesanan acara spesial. 2</p>
+    <p><strong>@matchaboy_bangkalan</strong></p>
+</div>
+
+<footer>
+    © 2026 Matchaboy Bangkalan | Nikmati Matchamu 🍃
+</footer>
+
+</body>
+</html>
